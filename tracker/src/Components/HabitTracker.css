@@ -1,0 +1,81 @@
+.habit-tracker-container {
+    background-color: grey;
+  max-width: 500px;
+  margin: 20px auto;
+  padding: 20px;
+  border-radius: 10px;
+  box-shadow: 0 4px 12px rgba(0,0,0,0.1);
+  font-family: Arial, sans-serif;
+}
+.delete-button {
+  background: transparent;
+  border: none;
+  color: #ff4d4d;
+  font-size: 18px;
+  cursor: pointer;
+  margin-left: 10px;
+  transition: color 0.2s ease;
+}
+
+.delete-button:hover {
+  color: #ff0000;
+}
+
+
+.habit-tracker-title {
+  text-align: center;
+  margin-bottom: 20px;
+  color: #222;
+}
+
+.input-section {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 10px;
+  margin-bottom: 20px;
+}
+
+.habit-input {
+  flex: 1;
+  padding: 10px 15px;
+  font-size: 18px;
+  border: 2px solid #ddd;
+  border-radius: 8px;
+  transition: border-color 0.3s ease;
+}
+
+.habit-input:focus {
+  outline: none;
+  border-color: #007BFF;
+}
+
+.add-button {
+    height: 35px;
+    width: 90px;
+    padding: 7px 26px;
+    font-size: 18px;
+    border-radius: 50px;
+    background-color: #007BFF;
+    border: none;
+    color: white;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.add-button:hover {
+  background-color: #0056b3;
+}
+
+.habit-list {
+  max-height: 400px;
+  overflow-y: auto;
+  padding-right: 5px;
+}
+
+@media (max-width: 600px) {
+  .habit-input, .add-button {
+    font-size: 16px;
+    padding: 8px 12px;
+  }
+}

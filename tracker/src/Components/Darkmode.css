@@ -1,0 +1,51 @@
+.darkmode-fab {
+  position: fixed;
+  top: 16px;
+  right: 16px;
+  width: 40px;
+  height: 40px;
+  background-color: #f0f0f0;
+  border: none;
+  border-radius: 50%;
+  box-shadow: 0 2px 6px rgba(0, 0, 0, 0.15);
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  z-index: 999;
+  transition: background-color 0.3s ease, transform 0.2s ease;
+}
+
+body.dark .darkmode-fab {
+  background-color: #333;
+}
+
+.darkmode-fab:hover {
+  transform: scale(1.1);
+}
+
+.darkmode-icon {
+  width: 24px;
+  height: 24px;
+  object-fit: contain;
+}
+
+body.light {
+  background-color: #ffffff;
+  color: #000000;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+body.dark {
+  background-color: #121212;
+  color: #ffffff;
+  transition: background-color 0.3s, color 0.3s;
+}
+
+@media (max-width: 600px) {
+  .darkmode-fab {
+    top: auto;       
+    bottom: 16px;     
+    right: 16px;      
+  }
+}
